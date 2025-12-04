@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_card"
+    android:padding="12dp">
+
+    <!-- Top row: icon, title, status badge -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_car_placeholder"
+            android:tint="#90A4AE" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Service"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:textColor="#0D1B2A"
+            android:layout_marginStart="10dp" />
+
+        <TextView
+            android:id="@+id/tvBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:text="Pending"
+            android:textSize="12sp"
+            android:textColor="#9C6F19"
+            android:background="@drawable/badge_status" />
+    </LinearLayout>
+
+    <!-- Garage / date time -->
+    <TextView
+        android:id="@+id/tvGarage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Garage"
+        android:textColor="#455A64"
+        android:layout_marginTop="6dp" />
+
+    <TextView
+        android:id="@+id/tvWhen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2025-11-12 10:30"
+        android:textColor="#607D8B"
+        android:layout_marginTop="2dp" />
+
+    <!-- Price -->
+    <TextView
+        android:id="@+id/tvPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$45.00"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:layout_marginTop="6dp" />
+
+    <!-- Actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/btnReschedule"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Reschedule" />
+
+        <Button
+            android:id="@+id/btnCancel"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Cancel" />
+    </LinearLayout>
+</LinearLayout>

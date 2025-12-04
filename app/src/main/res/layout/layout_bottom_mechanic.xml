@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:background="#FFFFFF"
+    android:elevation="6dp">
+
+    <Button
+        android:id="@+id/navMechHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="Dashboard"
+        android:textAllCaps="false"
+        android:textSize="12sp"
+        android:textColor="#0B57D0"
+        android:background="?android:attr/selectableItemBackground" />
+
+    <Button
+        android:id="@+id/navMechJobs"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="Jobs"
+        android:textAllCaps="false"
+        android:textSize="12sp"
+        android:textColor="#0B57D0"
+        android:background="?android:attr/selectableItemBackground" />
+
+    <Button
+        android:id="@+id/navMechSchedule"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="Schedule"
+        android:textAllCaps="false"
+        android:textSize="12sp"
+        android:textColor="#0B57D0"
+        android:background="?android:attr/selectableItemBackground" />
+
+    <Button
+        android:id="@+id/navMechServices"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="Services"
+        android:textAllCaps="false"
+        android:textSize="12sp"
+        android:textColor="#0B57D0"
+        android:background="?android:attr/selectableItemBackground" />
+
+</LinearLayout>

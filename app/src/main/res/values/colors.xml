@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand / primary -->
+    <color name="primary_blue">#4361EE</color>
+    <color name="primary_dark">#3A56D4</color>
+    <color name="primary_light">#4895EF</color>
+
+    <!-- Accent -->
+    <color name="accent_purple">#7209B7</color>
+    <color name="accent_pink">#F72585</color>
+    <color name="accent_green">#4CC9F0</color>
+
+    <!-- Surfaces -->
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_grey">#F5F7FA</color>
+
+    <!-- Gradients / background extras (optional) -->
+    <color name="background_gradient_start">#667EEA</color>
+    <color name="background_gradient_end">#764BA2</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212529</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="text_light">#ADB5BD</color>
+
+    <!-- Status -->
+    <color name="status_success">#4CAF50</color>
+    <color name="status_warning">#FF9800</color>
+    <color name="status_error">#F44336</color>
+
+    <!-- Icons -->
+    <color name="icon_active">#4361EE</color>
+    <color name="icon_inactive">#9E9E9E</color>
+    <color name="icon_disabled">#E0E0E0</color>
+
+    <!-- Legacy names (for any old layouts that still use them) -->
+    <color name="primary">@color/primary_blue</color>
+    <color name="primary_dark_legacy">@color/primary_dark</color>
+    <color name="accent">@color/accent_pink</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+
+    <color name="primary_blue_light">#E3F2FD</color>
+    <color name="accent_purple_light">#F3E5F5</color>
+    <color name="accent_pink_light">#FCE4EC</color>
+    <color name="accent_green_light">#E8F5E9</color>
+    <color name="surface_grey_dark">#E0E0E0</color>
+    <color name="white_alpha_80">#CCFFFFFF</color>
+    <color name="white_alpha_60">#99FFFFFF</color>
+
+</resources>

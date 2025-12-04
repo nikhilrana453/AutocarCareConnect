@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#FFFFFF"
+    android:padding="12dp"
+    android:elevation="3dp"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="6dp">
+
+    <!-- IMAGE ON LEFT -->
+    <ImageView
+        android:id="@+id/ivIconAdminRow"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginEnd="12dp"
+        android:background="#ECEFF1"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_services" />
+
+    <!-- TEXT ON RIGHT -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitleAdminRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Service • Garage"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#0D1B2A" />
+
+        <TextView
+            android:id="@+id/tvSubtitleAdminRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date • Email • Status"
+            android:textSize="12sp"
+            android:textColor="#607D8B"
+            android:layout_marginTop="2dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
